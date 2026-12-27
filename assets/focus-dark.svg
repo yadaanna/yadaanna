@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Research and engineering focus: reasoning, evaluation, GPU inference">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050507"/>
+      <stop offset="1" stop-color="#0d0a16"/>
+    </linearGradient>
+    <style>
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+  .sans { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .orbit { transform-box: view-box; animation: spin 28s linear infinite; }
+  .orbit2 { transform-box: view-box; animation: spinr 40s linear infinite; }
+  .pulse { animation: pulse 3.2s ease-in-out infinite; }
+  .dash { stroke-dasharray: 6 14; animation: dash 4s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes spinr { to { transform: rotate(-360deg); } }
+  @keyframes pulse { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+  @keyframes dash { to { stroke-dashoffset: -80; } }
+</style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="328" rx="20" fill="url(#bg)" stroke="#1f3a36" stroke-width="2"/>
+  <text class="mono" x="40" y="52" fill="#3dffb0" font-size="14" letter-spacing="3">RESEARCH &amp; ENGINEERING FOCUS</text>
+  <line x1="360" y1="47" x2="1160" y2="47" stroke="#1f3a36"/>
+  <polygon points="1166.1,50.5 1160.0,54.0 1153.9,50.5 1153.9,43.5 1160.0,40.0 1166.1,43.5" fill="#b48cff"/>
+  <rect x="36" y="92" width="360" height="206" rx="16" fill="#0b0f12" fill-opacity="0.72" stroke="#1f3a36" stroke-width="1.5"/><rect x="36" y="92" width="360" height="4" rx="2" fill="#3dffb0"/><polygon points="102.8,158.0 82.0,170.0 61.2,158.0 61.2,134.0 82.0,122.0 102.8,134.0" fill="#3dffb0" fill-opacity="0.14" stroke="#3dffb0" stroke-width="1.6"/><text class="mono" x="82" y="151" text-anchor="middle" fill="#3dffb0" font-size="14" font-weight="700">01</text><text class="sans" x="120" y="154" fill="#f3f6ff" font-size="24" font-weight="700">Reasoning</text><text class="sans" x="64" y="198" fill="#b9c3d9" font-size="16">Chain-of-thought and</text><text class="sans" x="64" y="222" fill="#b9c3d9" font-size="16">post-training: SFT, GRPO,</text><text class="sans" x="64" y="246" fill="#b9c3d9" font-size="16">and rewards a program</text><text class="sans" x="64" y="270" fill="#b9c3d9" font-size="16">can verify.</text><rect x="420" y="92" width="360" height="206" rx="16" fill="#0b0f12" fill-opacity="0.72" stroke="#1f3a36" stroke-width="1.5"/><rect x="420" y="92" width="360" height="4" rx="2" fill="#39f3ff"/><polygon points="486.8,158.0 466.0,170.0 445.2,158.0 445.2,134.0 466.0,122.0 486.8,134.0" fill="#39f3ff" fill-opacity="0.14" stroke="#39f3ff" stroke-width="1.6"/><text class="mono" x="466" y="151" text-anchor="middle" fill="#39f3ff" font-size="14" font-weight="700">02</text><text class="sans" x="504" y="154" fill="#f3f6ff" font-size="24" font-weight="700">Evaluation</text><text class="sans" x="448" y="198" fill="#b9c3d9" font-size="16">Paired benchmarks,</text><text class="sans" x="448" y="222" fill="#b9c3d9" font-size="16">automatic graders, and</text><text class="sans" x="448" y="246" fill="#b9c3d9" font-size="16">leakage checks between</text><text class="sans" x="448" y="270" fill="#b9c3d9" font-size="16">train and test sets.</text><rect x="804" y="92" width="360" height="206" rx="16" fill="#0b0f12" fill-opacity="0.72" stroke="#1f3a36" stroke-width="1.5"/><rect x="804" y="92" width="360" height="4" rx="2" fill="#b48cff"/><polygon points="870.8,158.0 850.0,170.0 829.2,158.0 829.2,134.0 850.0,122.0 870.8,134.0" fill="#b48cff" fill-opacity="0.14" stroke="#b48cff" stroke-width="1.6"/><text class="mono" x="850" y="151" text-anchor="middle" fill="#b48cff" font-size="14" font-weight="700">03</text><text class="sans" x="888" y="154" fill="#f3f6ff" font-size="24" font-weight="700">GPU Inference</text><text class="sans" x="832" y="198" fill="#b9c3d9" font-size="16">Serving and quantization:</text><text class="sans" x="832" y="222" fill="#b9c3d9" font-size="16">vLLM, llama.cpp, FP8 and</text><text class="sans" x="832" y="246" fill="#b9c3d9" font-size="16">GGUF on high-memory</text><text class="sans" x="832" y="270" fill="#b9c3d9" font-size="16">accelerators.</text>
+</svg>
