@@ -42,9 +42,17 @@
 
 <br/>
 
+
+## Featured Repositories
+
+| Repository | Description | Language | License |
+| --- | --- | --- | --- |
+| [vram-budget](https://github.com/yadaanna/vram-budget) | Zero-dependency Python CLI and library for estimating LLM weights, KV-cache, and activation VRAM across Dense and MoE architectures. | Python | MIT |
+| [reasoning-eval-kit](https://github.com/yadaanna/reasoning-eval-kit) | Lightweight Python toolkit for LLM reasoning answer extraction, Wilson confidence intervals, paired significance tests, and token-budget curves. | Python | MIT |
+
 ## Research & Engineering Focus
 
-This account is an independent workspace for AI and LLM systems. No project repositories are published yet; they will be listed here as they land. Current directions:
+This account is an independent workspace for AI and LLM systems. Current directions:
 
 | Track | Focus |
 | --- | --- |
