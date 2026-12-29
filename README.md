@@ -50,6 +50,7 @@
 | [vram-budget](https://github.com/yadaanna/vram-budget) | Zero-dependency Python CLI and library for estimating LLM weights, KV-cache, and activation VRAM across Dense and MoE architectures. | Python | MIT |
 | [reasoning-eval-kit](https://github.com/yadaanna/reasoning-eval-kit) | Lightweight Python toolkit for LLM reasoning answer extraction, Wilson confidence intervals, paired significance tests, and token-budget curves. | Python | MIT |
 | [kv-cache-planner](https://github.com/yadaanna/kv-cache-planner) | Zero-dependency Python CLI and library for GQA, MQA, and MLA KV-cache memory, PagedAttention block waste, and max-concurrency planning. | Python | MIT |
+| [agent-budget-guard](https://github.com/yadaanna/agent-budget-guard) | Zero-dependency Python CLI and library for modeling and enforcing token, latency, and USD cost budgets across multi-step agent runs, subagent trees, and retry loops. | Python | MIT |
 
 ## Research & Engineering Focus
 
