@@ -10,6 +10,7 @@
 
 <a href="https://github.com/yadaanna?tab=repositories"><img src="https://img.shields.io/badge/Repositories-050507?style=for-the-badge&logo=github&logoColor=3dffb0" alt="Repositories"></a>
 <a href="https://github.com/yadaanna"><img src="https://img.shields.io/badge/Profile-yadaanna-0d0a16?style=for-the-badge&logo=github&logoColor=39f3ff" alt="Profile"></a>
+<a href="https://yadaanna.github.io"><img src="https://img.shields.io/badge/Blog-050507?style=for-the-badge&logo=rss&logoColor=3dffb0" alt="Blog"></a>
 
 </div>
 
